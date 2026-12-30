@@ -1,0 +1,15 @@
+name: wastewater-env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.14
+  - pandas
+  - numpy
+  - openpyxl
+  - pillow
+  - pyyaml
+  - reportlab
+  - customtkinter
+  - pyinstaller

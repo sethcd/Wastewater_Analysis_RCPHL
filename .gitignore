@@ -1,0 +1,6 @@
+*.xlsx
+*.csv
+*.exe
+build/
+dist/
+__pycache__/

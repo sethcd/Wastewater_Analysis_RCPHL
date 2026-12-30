@@ -1,0 +1,107 @@
+###############################################################################################################
+                                        # Configuration Paths
+###############################################################################################################
+#this field specifies where CSV reports are sent over network for the California Department of Public Health (cdph) 
+#and for Riverside County Public Health's wastewater dashboard (epi). Paths are in Windows UNC format.
+
+output_paths:
+  cdph: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\CDPH Weekly report'
+  epi: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\EPI Weekly Report'
+
+  
+###############################################################################################################
+                                        # Analyst Information
+###############################################################################################################
+#Field for analysts dropdown. Necessary for report generation.
+
+#For analysts, format is:
+#analysts:
+  #- FirstName1 LastName1
+  #- FirstName2 LastName2
+
+analysts:
+  - Example Name
+
+###############################################################################################################
+                                        # Targets / Analytes
+###############################################################################################################
+# Wastewater app target definitions. Examples are included from RCPHL's workflow.
+# LOD values are expressed in copies/uL.
+
+#For targets, format is:
+  #QX600 analyte name:
+    #report_name:       Formal reported name.
+    #lod:               Measured LOD from validation testing.
+    #submitter_report:  Boolean to determine if analyte is recorded on the final submitter report.
+
+targets:
+  FluA:
+    report_name: Influenza A Virus
+    lod: 1.0
+    submitter_report: true
+
+  FluB:
+    report_name: Influenza B Virus
+    lod: 1.0
+    submitter_report: true
+
+  SC2:
+    report_name: SARS-CoV-2
+    lod: 1.0
+    submitter_report: true
+
+  RSVA-B:
+    report_name: Respiratory Syncytial Virus
+    lod: 1.0
+    submitter_report: true
+
+  BCoV:
+    report_name: Bovine Coronavirus
+    lod: 1.0
+    submitter_report: false
+
+  HepA:
+    report_name: Hepatitis A Virus
+    lod: 1.0
+    submitter_report: true
+  
+  Mpox-CI:
+    report_name: Mpox Virus - Clade I 
+    lod: 1.0
+    submitter_report: true
+
+  Mpox-CII:
+    report_name: Mpox Virus - Clade II 
+    lod: 1.0
+    submitter_report: true
+
+  Measles:
+    report_name: Measles Virus 
+    lod: 1.0
+    submitter_report: true
+
+###############################################################################################################
+                                        # Facility Information
+###############################################################################################################
+# For Submitters, the expected format is:
+
+# Specific Submitter (must match specimen log):
+#   facility:
+#   point_of_contact:
+#   address:
+#   submitter_email:
+#   submitter_phone: 
+#   contact_phone_number:
+#   fax_number:
+#   report_dir:   #network location where reports are sent to
+
+submitters:
+  Example Wastewater Treatment Plant:
+    facility: Example Wastewater Treatment Plant
+    point_of_contact: Example Contact
+    address: 123 Python St., Riverside, CA 
+    submitter_email: example@email.com
+    submitter_phone: 123-456-7890
+    contact_phone_number: 123-456-7890
+    fax_number: 123-456-7890          #use "N/A" if no fax number is available
+    report_dir: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\Example Wastewater Treatment Plant'

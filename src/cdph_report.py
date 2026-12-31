@@ -26,8 +26,6 @@ CDPH_COLUMNS = list(CDPH_COLUMN_MAP.values())
 def export_cdph(df: pd.DataFrame, output_path: str | Path,) -> None:
     """
     Format analyzed wastewater results for CDPH reporting.
-    
-    Path to be defined dynamically by user. Maybe use a context window?
     """
 
     report = (

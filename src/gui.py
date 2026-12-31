@@ -5,8 +5,8 @@ from pathlib import Path
 from tkinter import filedialog, messagebox
 
 import customtkinter as ctk
-from load_config import load_target_config
-from main import pipeline
+from Wastewater_Analysis_RCPHL.src.load_config import load_target_config
+from Wastewater_Analysis_RCPHL.src.main import pipeline
 from PIL import (
     Image,
     ImageTk,
@@ -18,7 +18,8 @@ from PIL import (
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-#import config - DO NOT MODIFY
+#import config
+#TODO: MODIFY BEFORE USE
 YAML_PATH = r'\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater\CONFIGURATION\config.yaml'
 
 config = load_target_config(YAML_PATH)

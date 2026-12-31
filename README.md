@@ -28,7 +28,7 @@ The application follows a sequential processing pipeline:
 
 A diagram of the pipeline and the primary modules associated is included below:
 
-![Wastewater Analysis Tool Architecture](./assets/architecture.png)
+![Wastewater Analysis Tool Data Pipeline](./assets/wastewater_workflow.png)
 
 ## Requirements
 

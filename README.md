@@ -109,7 +109,10 @@ The configuration file contains four primary sections:
 
 ### Output Paths
 
-Defines the directories where generated surveillance reports are saved.
+>[!IMPORTANT]
+>_Output Directory Configuration_: By default, all generated outputs are directed to the included `examples/` directory. Laboratories should update the output paths in `config.yaml` to reflect their local directory structure prior to routine use.
+
+Defines the directories where generated surveillance reports are saved. 
 
 ```yaml
 output_paths:
@@ -159,6 +162,8 @@ Defines facility-specific information used for individual PDF report generation.
 
 Each submitter must be identified using the same facility name appearing in the specimen log.
 
+Similar to output paths `report_dir` must be updated by users prior to routine usage.
+
 ```yaml
 submitters:
   Example Wastewater Treatment Plant:
@@ -204,7 +209,7 @@ The analytical export must contain the following columns:
 ### 2. Specimen Log
 
 >[!IMPORTANT]
->Workflow Compatibility: This application was developed specifically for the Riverside County Public Health Laboratory's wastewater surveillance workflow and is not designed to accommodate arbitrary specimen log formats. Laboratories seeking to incorporate this tool into their own post-analytical workflows should anticipate modifications to the source code to accommodate differences in data structure, formatting, and reporting requirements.
+>_Workflow Compatibility_: This application was developed specifically for the Riverside County Public Health Laboratory's wastewater surveillance workflow and is not designed to accommodate arbitrary specimen log formats. Laboratories seeking to incorporate this tool into their own post-analytical workflows should anticipate modifications to the source code to accommodate differences in data structure, formatting, and reporting requirements.
 
 An Excel workbook containing specimen collection and submitter metadata. An example specimen log is included in `examples/`
 

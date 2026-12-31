@@ -1,7 +1,7 @@
 import warnings
 import pandas as pd
 
-from criteria import MIN_ACCEPTED_DROPLETS, MIN_VALID_REPILCATES, MIN_DETECTED_REPLICATES
+from Wastewater_Analysis_RCPHL.src.criteria import MIN_ACCEPTED_DROPLETS, MIN_VALID_REPILCATES, MIN_DETECTED_REPLICATES
 
 def interpret(n_detected, n_valid):
     """

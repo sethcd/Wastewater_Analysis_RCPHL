@@ -82,7 +82,23 @@ conda activate wastewater-env
 ### 4. Launch the application
 
 ```bash
-python gui.py
+python src/gui.py
+```
+
+### 5. Building the Application
+
+To package the application into a standalone Windows executable using PyInstaller, run:
+
+```bash
+make package
+```
+
+The resulting executable will be located in the `dist/` directory.
+
+To remove generated build artifacts, execute:
+
+```bash
+make clean
 ```
 
 ## Configuration
@@ -164,7 +180,7 @@ The application requires two input files.
 
 ### 1. QX600 Analytical Export
 
-Export the analytical data table from the Bio-Rad QX600 software.
+Export the analytical **data table** from the Bio-Rad QX600 software. An example QX600 data table is included in `examples/`
 
 Supported formats:
 - `.xlsx`
@@ -187,7 +203,10 @@ The analytical export must contain the following columns:
 
 ### 2. Specimen Log
 
-An Excel workbook containing specimen collection and submitter metadata.
+>[!IMPORTANT]
+>Workflow Compatibility: This application was developed specifically for the Riverside County Public Health Laboratory's wastewater surveillance workflow and is not designed to accommodate arbitrary specimen log formats. Laboratories seeking to incorporate this tool into their own post-analytical workflows should anticipate modifications to the source code to accommodate differences in data structure, formatting, and reporting requirements.
+
+An Excel workbook containing specimen collection and submitter metadata. An example specimen log is included in `examples/`
 
 The application reads the `Specimen Log` worksheet.
 
@@ -220,7 +239,7 @@ Analytical criteria are defined in `criteria.py` and can be modified to accommod
 
 ## Output Files
 
-The application generates three categories of reports.
+The application generates three categories of reports:
 
 ### CDPH Surveillance Report
 

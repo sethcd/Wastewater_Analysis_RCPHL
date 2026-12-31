@@ -2,7 +2,7 @@ from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
-from aggregate_results import aggregate_results
+from Wastewater_Analysis_RCPHL.src.aggregate_results import aggregate_results
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_RIGHT
 from reportlab.lib.pagesizes import letter

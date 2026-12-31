@@ -2,15 +2,15 @@ from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
-from Wastewater_Analysis_RCPHL.src.aggregate_results import aggregate_results
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_RIGHT
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from aggregate_results import aggregate_results
 
 #logo image path
-LOGO_PATH = Path(__file__).parent / "assets" / "RUHS_PH_logo.png"
+LOGO_PATH = Path(__file__).parent.parent / "assets" / "RUHS_PH_logo.png"
 
 #predefining a color palette
 navy = colors.HexColor('#21384A'); grey=colors.HexColor('#586773'); line=colors.HexColor('#BAC3CB')

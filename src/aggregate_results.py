@@ -1,7 +1,8 @@
 import warnings
 
 import pandas as pd
-from Wastewater_Analysis_RCPHL.src.criteria import MIN_ACCEPTED_DROPLETS, EXPECTED_REPLICATES
+
+from criteria import EXPECTED_REPLICATES, MIN_ACCEPTED_DROPLETS
 
 CONC = "Sample Concentration(copies/L)"
 METADATA = ["wwtp_name", "sample_collect_date", "flow_rate_mgd"] 

@@ -276,12 +276,12 @@ Wastewater_Analysis_RCPHL/
 │
 ├── assets/                      # GUI and report images
 ├── example/                     # Example input files
-├── config.yaml                  # Application configuration
 ├── environment.yaml             # Conda environment specification
 ├── Makefile                     # Packaging automation
 ├── LICENSE                      # MIT License
 ├── README.md
 └── src/                         # Source Code
+    ├── config.yaml              # Application configuration
     ├── gui.py                   # Desktop application interface
     ├── main.py                  # Processing pipeline orchestrator
     ├── importer.py              # QX600 data importer

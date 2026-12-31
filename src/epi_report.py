@@ -2,7 +2,8 @@ import warnings
 from pathlib import Path
 
 import pandas as pd
-from Wastewater_Analysis_RCPHL.src.aggregate_results import aggregate_results
+
+from aggregate_results import aggregate_results
 
 EPI_MAP = {
     "sample_id": "Accession Number",

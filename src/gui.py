@@ -5,12 +5,13 @@ from pathlib import Path
 from tkinter import filedialog, messagebox
 
 import customtkinter as ctk
-from Wastewater_Analysis_RCPHL.src.load_config import load_target_config
-from Wastewater_Analysis_RCPHL.src.main import pipeline
 from PIL import (
     Image,
     ImageTk,
 )
+
+from load_config import load_target_config
+from main import pipeline
 
 #################################################################
                 # 1. APPLICATION CONFIGURATION
@@ -20,7 +21,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 #import config
 #TODO: MODIFY BEFORE USE
-YAML_PATH = r'\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater\CONFIGURATION\config.yaml'
+YAML_PATH = Path(__file__).resolve().parent / "config.yaml"
 
 config = load_target_config(YAML_PATH)
 
@@ -71,7 +72,7 @@ def create_transluscent_panel(width: int, height: int, opacity: int = 190):
 #     img.paste(region, (x, y))
 #     img.alpha_composite(Image.new("RGBA", (w, h), (255, 255, 255, opacity)), (x, y))
 
-background_path = Path(__file__).parent / "assets" / "WW_Picture.png"
+background_path = Path(__file__).parent.parent / "assets" / "WW_Picture.png"
 
 background = Image.open(background_path).convert("RGBA")
 background = background.resize((WIN_W, WIN_H))        # match the window exactly

@@ -1,16 +1,16 @@
 from datetime import datetime
 from pathlib import Path
 
-from Wastewater_Analysis_RCPHL.src.analysis import analysis
-from Wastewater_Analysis_RCPHL.src.cdph_report import export_cdph
-from Wastewater_Analysis_RCPHL.src.epi_report import export_epi_report
+from analysis import analysis
+from cdph_report import export_cdph
+from epi_report import export_epi_report
 
 #modules
-from Wastewater_Analysis_RCPHL.src.importer import DataImporter
-from Wastewater_Analysis_RCPHL.src.validate_results import interpret, filter_invalid_specimens
-from Wastewater_Analysis_RCPHL.src.join_metadata import SpecimenLog, join_specimen_metadata
-from Wastewater_Analysis_RCPHL.src.normalize_analysis import normalize_analysis_results
-from Wastewater_Analysis_RCPHL.src.submitter_report_gen import generate_submitter_reports
+from importer import DataImporter
+from join_metadata import SpecimenLog, join_specimen_metadata
+from normalize_analysis import normalize_analysis_results
+from submitter_report_gen import generate_submitter_reports
+from validate_results import filter_invalid_specimens, interpret
 
 
 def pipeline(input_log: str | Path, 

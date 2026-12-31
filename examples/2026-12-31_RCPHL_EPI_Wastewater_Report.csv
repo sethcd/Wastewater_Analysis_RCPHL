@@ -1,0 +1,3 @@
+Utility ID,Accession Number,Collection Date,Flow Rate [Millions Gallons/Day],Average Influenza A [copies/L],Average Influenza B [copies/L],Average SARS-CoV-2 [copies/L],Average RSV [copies/L]
+Example Facility 1,EXMPL260000001,2026-01-05,6.14,0.0,0.0,140395.9950764974,0.0
+Example Facility 2,EXMPL260000002,2026-01-05,27.42,0.0,0.0,101253.8145383199,0.0

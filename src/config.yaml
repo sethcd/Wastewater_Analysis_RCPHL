@@ -2,11 +2,12 @@
                                         # Configuration Paths
 ###############################################################################################################
 #this field specifies where CSV reports are sent over network for the California Department of Public Health (cdph) 
-#and for Riverside County Public Health's wastewater dashboard (epi). Paths are in Windows UNC format.
+#and for Riverside County Public Health's wastewater dashboard (epi). Paths will need to be updated for routine use.
+#Paths included here are for demonstration purposes only.
 
 output_paths:
-  cdph: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\CDPH Weekly report'
-  epi: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\EPI Weekly Report'
+  cdph: 'examples'
+  epi: 'examples'
 
   
 ###############################################################################################################
@@ -105,3 +106,23 @@ submitters:
     contact_phone_number: 123-456-7890
     fax_number: 123-456-7890          #use "N/A" if no fax number is available
     report_dir: '\\SERVER-NAME\SHARE-NAME\Folder\Subfolder\Wastewater Reports\Example Wastewater Treatment Plant'
+
+  Example Facility 1:
+    facility: Example Facility 1
+    point_of_contact: Example Contact
+    address: 321 Example St., Riverside, CA 
+    submitter_email: example1@email.com
+    submitter_phone: 123-456-7890
+    contact_phone_number: 123-456-7890
+    fax_number: 123-456-7890          #use "N/A" if no fax number is available
+    report_dir: 'examples'
+
+  Example Facility 2:
+    facility: Example Facility 2
+    point_of_contact: Example Contact
+    address: 456 Madeup Blvd., Riverside, CA 
+    submitter_email: example2@email.com
+    submitter_phone: 123-456-7890
+    contact_phone_number: 123-456-7890
+    fax_number: N/A          #use "N/A" if no fax number is available
+    report_dir: 'examples'

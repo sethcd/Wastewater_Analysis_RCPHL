@@ -274,26 +274,27 @@ The packaged executable is generated in the `dist` directory.
 ```text
 Wastewater_Analysis_RCPHL/
 │
-├── assets/                  # GUI and report images
-├── config.yaml              # Application configuration
-├── environment.yaml         # Conda environment specification
-├── Makefile                 # Packaging automation
-├── LICENSE                  # MIT License
+├── assets/                      # GUI and report images
+├── example/                     # Example input files
+├── config.yaml                  # Application configuration
+├── environment.yaml             # Conda environment specification
+├── Makefile                     # Packaging automation
+├── LICENSE                      # MIT License
 ├── README.md
-│
-├── gui.py                   # Desktop application interface
-├── main.py                  # Processing pipeline orchestrator
-├── importer.py              # QX600 data importer
-├── join_metadata.py         # Specimen metadata integration
-├── normalize_analysis.py    # Analytical data normalization
-├── analysis.py              # Concentration calculations
-├── validate_results.py      # Replicate QC and interpretation
-├── aggregate_results.py     # Replicate aggregation
-├── load_config.py           # YAML configuration loader
-├── criteria.py              # Analytical acceptance criteria
-├── cdph_report.py           # CDPH surveillance report
-├── epi_report.py            # Epidemiological report
-└── submitter_report_gen.py  # Individual PDF report generation
+└── src/                         # Source Code
+    ├── gui.py                   # Desktop application interface
+    ├── main.py                  # Processing pipeline orchestrator
+    ├── importer.py              # QX600 data importer
+    ├── join_metadata.py         # Specimen metadata integration
+    ├── normalize_analysis.py    # Analytical data normalization
+    ├── analysis.py              # Concentration calculations
+    ├── validate_results.py      # Replicate QC and interpretation
+    ├── aggregate_results.py     # Replicate aggregation
+    ├── load_config.py           # YAML configuration loader
+    ├── criteria.py              # Analytical acceptance criteria
+    ├── cdph_report.py           # CDPH surveillance report
+    ├── epi_report.py            # Epidemiological report
+    └── submitter_report_gen.py  # Individual PDF report generation
 ```
 
 ## Limitations and Intended Use
